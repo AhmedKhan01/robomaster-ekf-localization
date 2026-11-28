@@ -1,0 +1,7 @@
+{
+  "trials": 5,
+  "mean_odom_error_m": 0.04036527507992249,
+  "mean_ekf_error_m": 0.047127914133440814,
+  "x_1sigma_fraction": 0.4,
+  "y_1sigma_fraction": 1.0
+}

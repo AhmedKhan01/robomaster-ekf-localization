@@ -1,0 +1,33 @@
+{
+  "initial_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "initial_std": [
+    0.01,
+    0.01,
+    0.017453292519943295
+  ],
+  "tag_xy": [
+    1.0,
+    0.4
+  ],
+  "camera": [
+    0.08,
+    0.0,
+    0.0
+  ],
+  "q_rate": [
+    0.0001,
+    0.0001,
+    0.00030461741978670857
+  ],
+  "bearing_std_rad": 0.017453292519943295,
+  "nis_gate": null,
+  "sdk_y_sign": -1,
+  "sdk_yaw_sign": -1,
+  "max_odom_gap_s": 0.5,
+  "bearing_time_offset_s": 0.0,
+  "notes": "Eight-trial GAP-TOLERANT ANALYSIS, reviewed after collection. Limit0.50s allows logged0.294-0.378s gaps in03/04/06, all after last camera observation. Use recorded accumulated odometry increments and elapsed time; no new camera observations invented. Original0.25s strict subset01,02,05,07,08 also reported. Q/R and SDK signs unchanged; camera yaw0 and level mount assumed. Measured tag(1,.4)m camera(.08,0)m."
+}
