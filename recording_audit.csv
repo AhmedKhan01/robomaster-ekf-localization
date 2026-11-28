@@ -1,0 +1,9 @@
+trial,position_samples,yaw_samples,bearings,max_odom_gap_s,last_bearing_s,long_gap_after_last_bearing,passes_original_025s,end_marker,abort_marker,destination,contact
+trial_01,367,368,37,0.0997692270002517,8.358775182499812,False,True,True,False,Windows/OneDrive,None per experimenter
+trial_02,364,364,37,0.10043692199997167,8.336728962999587,False,True,True,False,Windows/OneDrive,None per experimenter
+trial_03,350,349,39,0.29417325500071456,8.826280082000267,True,False,True,False,Windows/OneDrive,None per experimenter
+trial_04,344,331,40,0.29494335900017177,8.954316653000205,True,False,True,False,Windows/OneDrive,None per experimenter
+trial_05,365,365,38,0.08382777700080624,8.478815447499983,False,True,True,False,Windows/OneDrive,None per experimenter
+trial_06,352,350,39,0.3784337460001552,8.799550733000615,True,False,True,False,Windows/OneDrive,None reported through trial05; later runs not separately confirmed
+trial_07,364,364,38,0.08032032400024036,8.531765849999829,False,True,True,False,Native Ubuntu requested,None reported through trial05; later runs not separately confirmed
+trial_08,362,362,39,0.08482415700018464,8.696431501999541,False,True,True,False,Native Ubuntu requested,None reported through trial05; later runs not separately confirmed

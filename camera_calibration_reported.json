@@ -1,0 +1,36 @@
+{
+  "source": "Calibration output reported by experimenter; original camera.npz not uploaded",
+  "family": "tag36h11",
+  "tag_id": 3,
+  "tag_side_m": 0.14,
+  "views": 56,
+  "image_size": [
+    1280,
+    720
+  ],
+  "rms_px": 1.1108984481424167,
+  "K": [
+    [
+      658.93360091,
+      0,
+      627.28892335
+    ],
+    [
+      0,
+      657.70778051,
+      351.5544525
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "dist": [
+    0.08968451,
+    -0.08823893,
+    0.0019596,
+    0.01713297,
+    0
+  ]
+}

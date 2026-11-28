@@ -1,0 +1,33 @@
+{
+  "initial_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "initial_std": [
+    0.01,
+    0.01,
+    0.017453292519943295
+  ],
+  "tag_xy": [
+    1.0,
+    0.4
+  ],
+  "camera": [
+    0.08,
+    0.0,
+    0.0
+  ],
+  "q_rate": [
+    0.0001,
+    0.0001,
+    0.00030461741978670857
+  ],
+  "bearing_std_rad": 0.017453292519943295,
+  "nis_gate": null,
+  "sdk_y_sign": -1,
+  "sdk_yaw_sign": -1,
+  "max_odom_gap_s": 0.25,
+  "bearing_time_offset_s": 0.0,
+  "notes": "Original0.25s timing criterion. Same state/noise/geometry settings as the all-eight analysis."
+}
